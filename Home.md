@@ -8,4 +8,5 @@ Welcome to the MyNotePad wiki!
 ## Reference
 
 - [wxWidgets: Documentation](https://docs.wxwidgets.org/3.0/)
-- [wxStyledTextCtrl - wxPyWiki](https://wiki.wxpython.org/wxStyledTextCtrl)
+- [wxStyledTextCtrl Class Reference](https://docs.wxwidgets.org/trunk/classwx_styled_text_ctrl.html)
+- [wxStyledTextCtrl stc.h](https://github.com/wxWidgets/wxWidgets/blob/c6d2f6d9fefb981d86ca5e87d8554c00dc99e2b8/include/wx/stc/stc.h)
